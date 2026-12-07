@@ -41,8 +41,8 @@ Custom-designed PCB that distributes power from the 6S Li-Ion battery to all
 
 - [x] Frame & motor selection
 - [x] PDB design (Gerbers ready)
-- [ ] Electronics assembly
-- [ ] Maiden flight
+- [x] Electronics assembly
+- [x] Maiden flight
 - [ ] Thermal camera integration
 - [ ] Jetson Orin onboard object detection
 
